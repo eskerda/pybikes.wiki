@@ -9,19 +9,23 @@ sharing projects. More importantly, it powers the [CityBikes] project.
 
 ## PyBikes 0.1
 
-Let's call the first revision of PyBikes 0.1. In fact, 0.1 was just a mess of different python files scattered along a lib/ folder. I "learnt" Python developing it, hence all the gotchas present on the code.
-
+Let's call the first revision of PyBikes 0.1. In fact, 0.1 was just a mess of different python files scattered along a lib/ folder. I "learnt" Python developing it, hence all the gotchas present on the code:
+* Over-inheritance and over-classing
+* Lack of consistency
+* Inexistent testing
+* No packaging
 
 ## PyBikes 0.2
 PyBikes 0.2 lives in the [experimental branch] for now. It is a complete rewrite in Python 3 of the last revision, and tries to solve all the inherent errors and deficiencies on 0.1:
-* Over-inheritance
-* Consistency
-* Testing
-* Packaging
+* Instead of classes for all systems, you get instances
+* Meta-data associated with each system
+* Separated data files to declare systems.
+* Almost-testing
+* Documentation
 
 See [architecture] for more details on implementation.
 
-The library is composed of a set of classes (under pybikes), and a pack of 
+The library is composed of a set of base classes and a pack of 
 data files that provide instances for all different systems.
 
 Usual usage(:):
