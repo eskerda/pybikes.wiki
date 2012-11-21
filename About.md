@@ -14,6 +14,10 @@ Let's call the first revision of PyBikes 0.1. In fact, 0.1 was just a mess of di
 * Lack of consistency
 * Inexistent testing
 * No packaging
+```
+>>> import bicing
+>>> stations = bicing.get_all()
+```
 
 ## PyBikes 0.2
 PyBikes 0.2 lives in the [experimental branch] for now. It is a complete rewrite in Python 3 of the last revision, and tries to solve all the inherent errors and deficiencies on 0.1:
@@ -27,8 +31,6 @@ See [architecture] for more details on implementation.
 
 The library is composed of a set of base classes and a pack of 
 data files that provide instances for all different systems.
-
-Usual usage(:):
 
     >>> import pybikes
     
@@ -79,6 +81,6 @@ Usual usage(:):
             root_url = 'http://capitalbikeshare.com/data/stations/', 
             meta = {'foo':'bar'})
 
-[architecture]: https://github.com/eskerda/PyBikes/wiki/architecture
-[experimental branch]: https://github.com/eskerda/PyBikes/tree/experimental
+[architecture]: wiki/architecture
+[experimental branch]: tree/experimental
 [CityBikes]: http://www.citybik.es
