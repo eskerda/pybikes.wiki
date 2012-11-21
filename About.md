@@ -13,7 +13,13 @@ Let's call the first revision of PyBikes 0.1. In fact, 0.1 was just a mess of di
 
 
 ## PyBikes 0.2
-PyBikes 0.2 lives in the [experimental branch] for now. It is a complete rewrite in Python 3 of the last revision, and tries to solve all the inherent errors on 0.1. See [architecture] for more details on implementation.
+PyBikes 0.2 lives in the [experimental branch] for now. It is a complete rewrite in Python 3 of the last revision, and tries to solve all the inherent errors and deficiencies on 0.1:
+* Over-inheritance
+* Consistency
+* Testing
+* Packaging
+
+See [architecture] for more details on implementation.
 
 The library is composed of a set of classes (under pybikes), and a pack of 
 data files that provide instances for all different systems.
