@@ -1,6 +1,4 @@
-PyBikes 0.2 lives in the experimental branch for now.
-
-From the readme..
+PyBikes 0.2 lives in the [experimental branch] for now.
 
 =======
 PyBikes
@@ -68,4 +66,5 @@ Usual usage(:):
             meta = {'foo':'bar'})
 
 
+[experimental branch]: https://github.com/eskerda/PyBikes/tree/experimental
 [CityBikes]: http://www.citybik.es
