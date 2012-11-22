@@ -61,16 +61,15 @@ With this definition, we could get an instance in two different ways:
 ### Manually
 ```
 >>> from pybikes import BixiSystem
->>> capital_bikeshare = BixiSystem(
-                            tag = 'cabi', 
-                            root_url = 'http://capitalbikeshare.com/data/stations/', 
-                            meta = { "name": "Capital BikeShare",
-                                     "city": "Washington, DC - Arlington, VA",
-                                     "country": "USA",
-                                     "latitude": 38.8951118,
-                                     "longitude": -77.0363658 
-                            }
-                        )
+>>> capital_bikeshare = BixiSystem( tag = 'cabi', 
+                                    root_url = 'http://capitalbikeshare.com/data/stations/', 
+                                    meta = { "name": "Capital BikeShare",
+                                             "city": "Washington, DC - Arlington, VA",
+                                             "country": "USA",
+                                             "latitude": 38.8951118,
+                                             "longitude": -77.0363658 
+                                    }
+                                  )
 ```
 ### Using the instance factory
 ```
