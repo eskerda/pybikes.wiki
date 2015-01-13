@@ -3,7 +3,7 @@ Missing bike systems
 
 This is a list of known bike-sharing systems that could be added to PyBikes.
 
-|Country|City|Provider|Scheme|Website|Type|URL|Notes|
+|Country|City|Operator|Scheme|Website|Type|URL|Notes|
 |:------|:---|:-------|:-----|:------|:---|:--|:------|
 |CH|Biel/Bienne|Velospot||http://www.velospot.ch|HTML/JS|http://www.velospot.ch/index.php?option=com_velospot&controller=search_station&city=Biel&Itemid=5&lang=de||
 |CH|La Chaux-de-Fonds|Velospot||http://www.velospot.ch|HTML/JS|http://www.velospot.ch/index.php?option=com_velospot&controller=search_station&city=La+Chaux-de-Fonds&Itemid=45&lang=de||
@@ -23,6 +23,7 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |FR|Rennes|Keolis|LE vélo STAR||XML|http://data.keolis-rennes.com/fr/les-donnees/api-version-2.html|Need API key|
 |FR|Saint-Étienne||VéliVert|http://www.velivert.fr|Google Maps||VeliVert (Android)|
 |FR|Valence||Libélo|http://www.velo-libelo.fr|Google Maps|||
+|GB||Hourbike||http://www.hourbike.com|Google Maps|||
 |GR||EasyBike|||JSON|http://api.easybike.gr/cities.php||
 |GR|||Cyclopolis|http://cyclopolis.gr|Google Maps|||
 |IE|Cork|Coca-Cola Zero® Bikes|||Google Maps|||
