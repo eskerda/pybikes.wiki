@@ -1,0 +1,41 @@
+Missing bike systems
+====================
+
+This is a list of known bike-sharing systems that could be added to PyBikes.
+
+|Country|City|Provider|Scheme|Website|Type|URL|Notes|
+|:------|:---|:-------|:-----|:------|:---|:--|:------|
+|CH|Biel/Bienne|Velospot||http://www.velospot.ch|HTML/JS|http://www.velospot.ch/index.php?option=com_velospot&controller=search_station&city=Biel&Itemid=5&lang=de||
+|CH|La Chaux-de-Fonds|Velospot||http://www.velospot.ch|HTML/JS|http://www.velospot.ch/index.php?option=com_velospot&controller=search_station&city=La+Chaux-de-Fonds&Itemid=45&lang=de||
+|CH|Le Locle|Velospot||http://www.velospot.ch|HTML/JS|||
+|CH|Neuchâtel|Velospot||http://www.velospot.ch|HTML/JS|||
+|CH|Thun|Velospot||http://www.velospot.ch|HTML/JS|||
+|CH||PubliBike||https://www.publibike.ch|Google Maps||Lots of information here|
+|CO|Medellin||Encicla|http://encicla.gov.co|JSON|http://encicla.gov.co/wp-admin/admin-ajax.php|manual vs. auto stations|
+|FR|Avignon||Vélopop|http://www.velopop.fr|Google Maps|http://www.velopop.fr/stations.html||
+|FR|Bordeaux||Vcub||Google Maps||La Bonne Station (Android)|
+|FR|Caen|SmartBike (ClearChannel)|Véol|||||
+|FR|Chalon-sur-Saône||Réflex||Google Maps|||
+|FR|Clermont-Ferrand|Vélogik?|C.vélo||XML|http://cli-velo-clermont.gir.fr/avcstations.xml||
+|FR|Dijon||Velodi||Google Maps|||
+|FR|La Rochelle||Yélo||Google Maps|||
+|FR|Orléans||Vélo'+|https://www.agglo-veloplus.fr|HTML||No coordinates|
+|FR|Rennes|Keolis|LE vélo STAR||XML|http://data.keolis-rennes.com/fr/les-donnees/api-version-2.html|Need API key|
+|FR|Saint-Étienne||VéliVert|http://www.velivert.fr|Google Maps||VeliVert (Android)|
+|FR|Valence||Libélo|http://www.velo-libelo.fr|Google Maps|||
+|GR||EasyBike|||JSON|http://api.easybike.gr/cities.php||
+|GR|||Cyclopolis|http://cyclopolis.gr|Google Maps|||
+|IE|Cork|Coca-Cola Zero® Bikes|||Google Maps|||
+|IE|Galway|Coca-Cola Zero® Bikes|||Google Maps|||
+|IE|Limerick|Coca-Cola Zero® Bikes|||Google Maps|||
+|KZ|Astana||Astana Bike|http://www.velobike.kz|JSON|http://www.velobike.kz/rest/app.php/stations?lang=en&_dc=1420672424173||
+|LU|Esch-sur-Alzette||Vël'Ok|http://www.velok.lu|Google Maps|||
+|SK|Bratislava|||http://whitebikes.info|JSON|http://whitebikes.info/command.php?action=map:markers|only bikes count, no empty spots count|
+|TR|Antbis|baksi|ANTBiS|http://www.antbis.com|Google Maps|http://abone.antbis.com/harita.asp|http://www.baksi.com.tr/|
+|TR|İzmir||Bisim|http://www.bisim.com.tr|Google Maps|http://abone.bisim.com.tr/harita.asp||
+|TR|İzmit|baksi|Kobis|http://www.kobis.com.tr|Google Maps|http://abone.kobis.com.tr/harita.asp||
+|TW|||YouBike|http://taipei.youbike.com.tw|JSON|http://taipei.youbike.com.tw/cht/useAPI.php […]|POST|
+
+Useful information
+------------------
+* [The Bike-Sharing Worl Map](http://www.bikesharingworld.com/)
