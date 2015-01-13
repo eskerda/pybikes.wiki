@@ -38,4 +38,4 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 
 Useful information
 ------------------
-* [The Bike-Sharing Worl Map](http://www.bikesharingworld.com/)
+* [The Bike-sharing World Map](http://www.bikesharingworld.com/)
