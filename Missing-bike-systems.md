@@ -31,6 +31,7 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |IE|Limerick|Coca-Cola Zero® Bikes|||Google Maps|||
 |KZ|Astana||Astana Bike|http://www.velobike.kz|JSON|http://www.velobike.kz/rest/app.php/stations?lang=en&_dc=1420672424173||
 |LU|Esch-sur-Alzette||Vël'Ok|http://www.velok.lu|Google Maps|||
+|MX|Guadalajara||MIBICI|https://mibici.net|HTML/JS|https://amg.bktbp.com/monitor.php||
 |SK|Bratislava|||http://whitebikes.info|JSON|http://whitebikes.info/command.php?action=map:markers|only bikes count, no empty spots count|
 |TR|Antbis|baksi|ANTBiS|http://www.antbis.com|Google Maps|http://abone.antbis.com/harita.asp|http://www.baksi.com.tr/|
 |TR|İzmir||Bisim|http://www.bisim.com.tr|Google Maps|http://abone.bisim.com.tr/harita.asp||
