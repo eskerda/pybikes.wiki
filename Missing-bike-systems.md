@@ -24,7 +24,6 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |FR|Saint-Étienne||VéliVert|http://www.velivert.fr|Google Maps||VeliVert (Android)|
 |FR|Valence||Libélo|http://www.velo-libelo.fr|Google Maps|||
 |GB||Hourbike||http://www.hourbike.com|Google Maps|||
-|GR||EasyBike|||JSON|http://api.easybike.gr/cities.php||
 |GR|||Cyclopolis|http://cyclopolis.gr|Google Maps|||
 |IE|Cork|Coca-Cola Zero® Bikes|||Google Maps|||
 |IE|Galway|Coca-Cola Zero® Bikes|||Google Maps|||
