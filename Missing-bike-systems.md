@@ -37,6 +37,7 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |TR|İzmir||Bisim|http://www.bisim.com.tr|Google Maps|http://abone.bisim.com.tr/harita.asp||
 |TR|İzmit|baksi|Kobis|http://www.kobis.com.tr|Google Maps|http://abone.kobis.com.tr/harita.asp||
 |TW|||YouBike|http://taipei.youbike.com.tw|JSON|http://taipei.youbike.com.tw/cht/useAPI.php […]|POST|
+|UK||Hourbike||http://www.hourbike.com|HTML/JS|||
 |US|Cincinnati|B-cycle|Red Bike|http://www.cincyredbike.org|HTML|http://www.cincyredbike.org/locations/|`<object>` tag with JSON string|
 
 Useful information
