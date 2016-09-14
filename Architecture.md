@@ -1,6 +1,6 @@
 PyBikes package is an instance factory of different bike sharing systems. All systems subclass the base classes BikeShareSystem and BikeShareStation. A BikeShareSystem contains BikeShareStations.
 
-As a result of the incoherence on available data in each bike sharing scheme, one of the main features of v0.2 is the possibility of including metadata to any class. As a result of this, all classes have mandatory fields and flexible fields.
+As a result of the incoherence on available data in each bike sharing scheme all classes have mandatory fields and flexible fields.
 
 ## BikeShareSystem
 This class represents a bike sharing system (not to mistake with a bike sharing scheme). Different companies have different systems, but usually these companies install more than one scheme, and hopefully use the same syntax between schemes.
