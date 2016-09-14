@@ -103,5 +103,5 @@ With this definition, we could get an instance in two different ways:
 ```
 ```
 >>> import pybikes
->>> capital_bikeshare = pybikes.getBikeShareSystem('bixi','cabi')
+>>> capital_bikeshare = pybikes.get('cabi')
 ```
