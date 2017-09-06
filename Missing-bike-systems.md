@@ -5,6 +5,7 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 
 |Country|City|Operator|Scheme|Website|Type|URL|Notes|
 |:------|:---|:-------|:-----|:------|:---|:--|:------|
+|BR|Belém|Tembici||https://bikebelem.tembici.com.br|HTML/JS|https://bikebelem.tembici.com.br/mapaestacao.aspx||
 |CH|Biel/Bienne|Velospot||http://www.velospot.ch|HTML/JS|http://www.velospot.ch/index.php?option=com_velospot&controller=search_station&city=Biel&Itemid=5&lang=de||
 |CH|La Chaux-de-Fonds|Velospot||http://www.velospot.ch|HTML/JS|http://www.velospot.ch/index.php?option=com_velospot&controller=search_station&city=La+Chaux-de-Fonds&Itemid=45&lang=de||
 |CH|Le Locle|Velospot||http://www.velospot.ch|HTML/JS|||
