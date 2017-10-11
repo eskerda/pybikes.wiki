@@ -29,6 +29,15 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |IE|Cork|Coca-Cola Zero® Bikes|||Google Maps|||
 |IE|Galway|Coca-Cola Zero® Bikes|||Google Maps|||
 |IE|Limerick|Coca-Cola Zero® Bikes|||Google Maps|||
+|JP|Ikeda/Ibigawa|Yoro Tetsudo Train Cycle|Docomo Cycle||Google Maps|http://docomo-cycle.jp/yotetsu/||
+|JP|Kanagawa|Let's Bike|Docomo Cycle||Google Maps|http://docomo-cycle.jp/kensei/||
+|JP|Kinugawa Onsen|d-bikeshare members|Docomo Cycle||Google Maps|http://docomo-cycle.jp/dbsmembers/||
+|JP|Kobe|Kobelin|Docomo Cycle||Google Maps|http://www.kobelin.jp/map/||
+|JP|Koshu|Gururin|Docomo Cycle||Google Maps|http://docomo-cycle.jp/koshu/||
+|JP|Okinawa|Okinawa Bike Share|Docomo Cycle||Google Maps|http://docomo-cycle.jp/okinawa/en.html||
+|JP|Osaka|HUBchari|Docomo Cycle||Google Maps|http://www.hubchari.com/port_map/||
+|JP|Tohoku|Cycling trip in Tohoku|Docomo Cycle||Google Maps|http://docomo-cycle.jp/tohoku/||
+|JP|Tokyo|Tokyo Bicycle Sharing|Docomo Cycle||Google Maps|http://docomo-cycle.jp/tokyo-project/en_index.html||
 |KZ|Astana||Astana Bike|http://www.velobike.kz|JSON|http://www.velobike.kz/rest/app.php/stations?lang=en&_dc=1420672424173||
 |LU|Esch-sur-Alzette||Vël'Ok|http://www.velok.lu|Google Maps|||
 |MX|Guadalajara||MIBICI|https://mibici.net|HTML/JS|https://amg.bktbp.com/monitor.php||
