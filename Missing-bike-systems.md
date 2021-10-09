@@ -38,6 +38,12 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |JP|Osaka|HUBchari|Docomo Cycle||Google Maps|http://www.hubchari.com/port_map/||
 |JP|Tohoku|Cycling trip in Tohoku|Docomo Cycle||Google Maps|http://docomo-cycle.jp/tohoku/||
 |JP|Tokyo|Tokyo Bicycle Sharing|Docomo Cycle||Google Maps|http://docomo-cycle.jp/tokyo-project/en_index.html||
+|KR||Nine2one|Elecle|https://elecle.bike||||
+|KR||Kakao Mobility Corp.|Kakao T Bike|https://kakaomobility.com/contents/10||||
+|KR|Daejeon|Daejeon Metropolitan City Facilities Management Corporation|Tashu|https://new.tashu.or.kr|JSON|https://new.tashu.or.kr/openapi.do|POST|
+|KR|Gwangju|Gwangju Metropolitan City|Tarangge|https://www.tarangge.gwangju.go.kr||https://www.tarangge.gwangju.go.kr/sts/subPage01.do|
+|KR|Sejong|SCTC|Eouling|https://sejongbike.kr|JSON/XML|https://www.data.go.kr/data/15064617/fileData.do||
+|KR|Seoul|Seoul Metropolitan Government|Seoul Bike|https://www.bikeseoul.com|JSON/XML|https://data.seoul.go.kr/dataList/OA-15493/A/1/datasetView.do|Useful information(In Korean): https://ddareunge-5.tistory.com/63|
 |KZ|Astana||Astana Bike|http://www.velobike.kz|JSON|http://www.velobike.kz/rest/app.php/stations?lang=en&_dc=1420672424173||
 |LU|Esch-sur-Alzette||Vël'Ok|http://www.velok.lu|Google Maps|||
 |MX|Guadalajara||MIBICI|https://mibici.net|HTML/JS|https://amg.bktbp.com/monitor.php||
