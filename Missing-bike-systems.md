@@ -13,17 +13,11 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |CH|Thun|Velospot||http://www.velospot.ch|HTML/JS|||
 |CH||PubliBike||https://www.publibike.ch|Google Maps||Lots of information here|
 |CO|Medellin||Encicla|http://encicla.gov.co|JSON|http://encicla.gov.co/wp-admin/admin-ajax.php|manual vs. auto stations|
-|FR|Avignon||Vélopop|http://www.velopop.fr|Google Maps|http://www.velopop.fr/stations.html||
-|FR|Bordeaux||Vcub||Google Maps||La Bonne Station (Android)|
 |FR|Caen|SmartBike (ClearChannel)|Véol|||||
 |FR|Chalon-sur-Saône||Réflex||Google Maps|||
-|FR|Clermont-Ferrand|Vélogik?|C.vélo||XML|http://cli-velo-clermont.gir.fr/avcstations.xml||
 |FR|Dijon||Velodi||Google Maps|||
 |FR|La Rochelle||Yélo||Google Maps|||
 |FR|Orléans||Vélo'+|https://www.agglo-veloplus.fr|HTML||No coordinates|
-|FR|Rennes|Keolis|LE vélo STAR||XML|http://data.keolis-rennes.com/fr/les-donnees/api-version-2.html|Need API key|
-|FR|Saint-Étienne||VéliVert|http://www.velivert.fr|Google Maps||VeliVert (Android)|
-|FR|Valence||Libélo|http://www.velo-libelo.fr|Google Maps|||
 |GB||Hourbike||http://www.hourbike.com|Google Maps|||
 |GR|||Cyclopolis|http://cyclopolis.gr|Google Maps|||
 |JP|Ikeda/Ibigawa|Yoro Tetsudo Train Cycle|Docomo Cycle||Google Maps|http://docomo-cycle.jp/yotetsu/||
