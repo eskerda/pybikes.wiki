@@ -26,9 +26,6 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |FR|Valence||Libélo|http://www.velo-libelo.fr|Google Maps|||
 |GB||Hourbike||http://www.hourbike.com|Google Maps|||
 |GR|||Cyclopolis|http://cyclopolis.gr|Google Maps|||
-|IE|Cork|Coca-Cola Zero® Bikes|||Google Maps|||
-|IE|Galway|Coca-Cola Zero® Bikes|||Google Maps|||
-|IE|Limerick|Coca-Cola Zero® Bikes|||Google Maps|||
 |JP|Ikeda/Ibigawa|Yoro Tetsudo Train Cycle|Docomo Cycle||Google Maps|http://docomo-cycle.jp/yotetsu/||
 |JP|Kanagawa|Let's Bike|Docomo Cycle||Google Maps|http://docomo-cycle.jp/kensei/||
 |JP|Kinugawa Onsen|d-bikeshare members|Docomo Cycle||Google Maps|http://docomo-cycle.jp/dbsmembers/||
