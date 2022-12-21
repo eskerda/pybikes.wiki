@@ -48,4 +48,3 @@ Useful information
 ------------------
 * [The Bike-sharing World Map](http://www.bikesharingworld.com/)
 * [List of bicycle sharing systems](https://en.wikipedia.org/wiki/List_of_bicycle_sharing_systems) (Wikipedia)
-* [Map of the World's Bike Share Systems](https://www.google.com/fusiontables/DataSource?docid=1HvzgkIUG0yN9N7ABMbSsHgLA5BAb2T94k1vxdBed)
