@@ -37,7 +37,6 @@ This is a list of known bike-sharing systems that could be added to PyBikes.
 |KR|Seoul|Seoul Metropolitan Government|Seoul Bike|https://www.bikeseoul.com|JSON/XML|https://data.seoul.go.kr/dataList/OA-15493/A/1/datasetView.do|Useful information(In Korean): https://ddareunge-5.tistory.com/63|
 |KZ|Astana||Astana Bike|http://www.velobike.kz|JSON|http://www.velobike.kz/rest/app.php/stations?lang=en&_dc=1420672424173||
 |LU|Esch-sur-Alzette||Vël'Ok|http://www.velok.lu|Google Maps|||
-|MX|Guadalajara||MIBICI|https://mibici.net|HTML/JS|https://amg.bktbp.com/monitor.php||
 |SK|Bratislava|||http://whitebikes.info|JSON|http://whitebikes.info/command.php?action=map:markers|only bikes count, no empty spots count|
 |TH|Bangkok|Pun Pun Bike Share||http://www.punpunbikeshare.com|JSON|http://pcc.punpunbikeshare.com/index.php?r=api2/listStations&token=1111&key=3e5cc0883cf7134b6b3ea7157d2cb4ef||
 |TW|||YouBike|http://taipei.youbike.com.tw|JSON|http://taipei.youbike.com.tw/cht/useAPI.php […]|POST|
